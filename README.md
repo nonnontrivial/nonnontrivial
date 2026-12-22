@@ -3,5 +3,5 @@
 
 ### i've worked on
 
-- edge AI for decision support in defense (linux, python, langgraph, microk8s, podman, postgres)
+- edge AI for decision support in defense (linux, python, langgraph, microk8s, mongodb)
 - frontends of digraph-based tools for manufacturing execution and conversation design (react, redux, typescript, gRPC)
